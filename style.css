@@ -360,7 +360,7 @@ border: 1px solid ;
     box-sizing: border-box;
     margin-top: -300px;
     margin-bottom: 0px;
-    margin-left: 0px;
+    margin-left: 50px;
     margin-left: 970px;
     position: absolute;
     
@@ -379,19 +379,16 @@ border: 1px solid ;
     left: 517.078px;
     margin-bottom: 0px;
     margin-left: 0px;
-    margin-top: 700px;
+
     margin-right: 0px;
-top: 363.031px;
+margin-top: -50px;
 width: 420.594px;
 overflow-clip-margin: content-box;
 overflow-y: clip;
 overflow-x: clip;
 }
 
-.allseecurity{
 
-    margin-top: 200px;
-}
 .security{
     display: flex;
     font-size: 16px;
@@ -407,14 +404,11 @@ overflow-x: clip;
 }
 
 
-.thelemonbag{
-    margin-top: 180px;
 
-}
 .lemondeco{
-    margin-bottom: 0px;
+    
 width: 100px;
-    height: 100px;
+    height: 80px;
     vertical-align: middle;
     animation: rotateIcon 5s linear infinite;
 }
@@ -434,23 +428,22 @@ width: 100px;
 .lock1{
     box-sizing: border-box;
     height: 37px;
-    left: 0px;
+
     width: 37px;
     overflow-clip-margin: content-box;
     overflow-y: clip;
     overflow-x: clip;
-    line-height: 27.2;
-    z-index: 10;
-    letter-spacing: -0.48px;
-    margin-top: 30px;
-    margin-left: 30px;
+    margin-left:100px;
+    
+    
+    
 }
 
 
 .allsecurity{
     display: block;
-    margin-top: -90px;
-    margin-left: 120px;
+    
+    margin-left: 150px; 
 }
 
 
@@ -533,7 +526,7 @@ margin-left: 1100px;
 
 
 
-.easy{
+ .easy{
 background-attachment: scroll;
 background-clip: border-box;
 background-color: rgb(255 255 255);
@@ -542,13 +535,13 @@ background-origin: padding-box;
 padding-left: 16px;
 padding-right: 16px;
 padding-top: 60px;
-position:relative;
+
 
 background-size: auto;
 border-radius:0 0 80px 80px; 
-border-style: solid;
-height:1500px;
-} */
+
+height:1500px; 
+} 
 
 
 /* .wme{ animation: pop 1s ease-in;
@@ -620,7 +613,7 @@ margin-top: 18px;}
    height: 500px;
    padding-left: 50px;
    padding-right: 50px;
-   margin-top: 70px;
+   /* margin-top: 70px; */
 
 } 
 
@@ -956,7 +949,7 @@ transition: opacity 0.6s ease;
 
 
 
-.cardD{ transform: translateY(-1100px);
+.cardD{ transform: translateY(-1050px);
     border-radius: 10px;
     border-width: 2px;
     background-color: #f1f6f7;
@@ -967,7 +960,7 @@ transition: opacity 0.6s ease;
    height: 500px;
    padding-left: 50px;
    padding-right: 50px;
-   margin-top: 50px;
+   
    margin-left: 5px;
 
 } 
@@ -1059,7 +1052,6 @@ left: 5; */
 opacity: 0;
 width: 320px;
 height: 300px;
-margin-top: 40px; 
 transition: opacity 0.6s ease;
 }
 .cardDimg2:hover{
@@ -1071,7 +1063,7 @@ transition: opacity 0.6s ease;
 
 
 
-.cardE{ transform: translateY(-1100px);
+.cardE{ transform: translateY(-1550px);
     border-radius: 10px;
     border-width: 2px;
     background-color: #f1f6f7;
@@ -1082,7 +1074,7 @@ transition: opacity 0.6s ease;
    height: 500px;
    padding-left: 50px;
    padding-right: 50px;
-   margin-top: -500px;
+   
    margin-left: 450px;
 
 } 
@@ -1187,7 +1179,7 @@ transition: opacity 0.6s ease;
 
 
 
-.cardF{ transform: translateY(-1100px);
+.cardF{ transform: translateY(-2050px);
     border-radius: 10px;
     border-width: 2px;
     background-color: #f1f6f7;
@@ -1198,7 +1190,7 @@ transition: opacity 0.6s ease;
    height: 500px;
    padding-left: 50px;
    padding-right: 50px;
-   margin-top: -500px;
+   
    margin-left: 900px;
 
 } 
@@ -1333,11 +1325,13 @@ left: -400px;
     flex-direction: column;
     display: flex;
     height: 1200px;
+    
+    
 }
 .black1{
     padding-left: 70px;
     padding-top: 70px;
-}
+} 
 
 .investifybtn{
     display: flex;
@@ -1348,7 +1342,7 @@ left: -400px;
     border: none;
     border-radius: 30px;
     padding: 6px 20px 6px 20px;
-    position: relative;
+    
     
     
 }
@@ -1406,7 +1400,7 @@ letter-spacing: -3px;
 .youtube{
     background-color: #F2F7F8;
     height: 900px;
-    position: relative;
+    
     /* transform: translateY(-20%); */
     /* padding-top: -30px; */
     
@@ -1416,8 +1410,8 @@ letter-spacing: -3px;
     margin-left: 170px; 
     width: 1100px;
     /* margin: -180px auto 0; */
-    /* z-index: 2; */
-    /* aspect-ratio: 16 / 9; */
+     z-index: 2; 
+    aspect-ratio: 16 / 9; 
     transform: translateY(-20%);
     border-style: solid;
     border-radius: 30px;
@@ -1481,25 +1475,55 @@ border-color: #E7E7E7;
 }
 
 @media screen  and (min-width: 0px)and (max-width: 500px){
-/* .menu{ display: flex;} */
+
 .yl{ display: none;}
-.pz{display: none;}
-.divdiv{display: block;}
-.hero{display: block;}
-.header{display: block;}
-.maincard{display: block;}
-.cardC{display: block;}
-.ABC{ display: block;}
-.btnia{display: block;}
-.familylogo{display: block;}
-.fimage{display: block;}
-.allsecurity{display: block;}
-.easy{display: block;}
+.pz{display: none; margin-left: 20px;}
+.menumenu{display: flex; margin-left: -20px;}
+
+.hero{display:block; margin-right:900px;}
+.ullu{display:block; margin-left:-150px;}
+.love{display: block; transform: scale(0.28); margin-left: -750px; margin-top: -290px; }
+.fimage{display: block; margin-left: 180px;}
+.header{display:block; height: 900px; }
+.absolute2{display:block; margin-top: -650px; margin-left: -100;}
+.absoute3{display:block; margin-bottom: 50px;}
+.happy{display: block; transform: translateY(150px); margin-left:390px;}
+.lemonbag{display:block; margin-left: 300px; transform: translateY(150px); }
+.learnmore{display:none; margin-left: 390px; transform: translateY(90px); }
+.easy{display:block; margin-left: 20px;  transform: scale(0.1); transform: translateY(10px); height: 1200px; width: 450px;} 
+.diva{display:block; margin-left: 10px;  transform: translateY(50px); width: 450px;}
+.many{display:block; width:400px;}
+
+.cardB{display:block; transform:translateY(-20px); margin-left:20px;}
+.cardC{display:block; transform:translateY(-50px); margin-left:20px;}
+.cardD{display:block; transform:translateY(-100px); margin-left:20px;}
+.cardE{display:block; transform:translateY(-200px); margin-left:20px}
+.cardF{display:block; transform:translateY(-250px); margin-left:20px;} 
+.blacksec{display:block; transform: translateY(300px); margin-left:-90px; transform: scale(0.5); width: 700px; height: 2000px;}
+.black1{display:block; transform:translateY(-700px); margin-left:20px; transform: scale(0.5); width: 400px; height: 600px;}
+.bordercontainer{display:block; transform:translateY(-00px); margin-left:-40px; transform: scale(1.0); width: 900px; height: 900px; }
+.card1{transform: scale(2.9); margin-left: 370px; padding-top:50px; } 
+.card2{transform: scale(2.9); margin-left: 370px; padding-top:100px; }
+.card3{transform: scale(2.9); margin-left: 370px; padding-top:130px; }
+.write{display:none; transform:translateY(-150px); margin-left:200px; transform: scale(2.5);}
+.bordercontainer1{display:block; margin-top: 700px; margin-left:40px; transform: scale(1.5); width: 600px; height: 580px;}
+.cards{display:block; margin-top: 1200px; margin-left:20px; transform: scale(2.5); width: 400px; height: 600px;}
+.cardss{display:block; margin-top: 100px; margin-left:90px; transform: scale(1.5); width: 400px; height: 500px;}
+.bordercontainer2{display:block; margin-top: 200px; margin-left:95px; transform: scale(2.5); width: 400px; height: 480px;}
+.youtube{display:block;  margin-left:-90px; transform: scale(0.5); width: 20px; height: 400px; margin-top: -500px;} 
+.rihan{ display: none; }
+
+.free{display:block; margin-top: -170px; margin-left:-500px; transform: scale(0.3); width: 1500px; height: 600px;}
+.shake{height: 1200px; width: 50px;}
 
 
-}
+.boxes{display:block; margin-top: -480px; margin-left:-160px; transform: scale(0.5); width: 800px; height: 100px;} 
+.fau{display:block; margin-top: 250px; margin-left:-450px; transform: scale(0.9); width: 800px; height: 100px;}
 
+.last{display:block; margin-top: -400px; margin-left:-200px; transform: scale(0.5); width: 900px; height: 600px;}
+.green{display:none}
+.blue{display:none}
+.picss{display:block; transform:scale(0.7); width: 490px; margin-left:-250px }
+.pz{display:none}
 
-@media screen {
-    
 }
